@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Documentation Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav id="navbar">
+    <header>CSS Basics Documentation</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Selectors">Selectors</a>
+    <a class="nav-link" href="#Box_Model">Box Model</a>
+    <a class="nav-link" href="#Flexbox">Flexbox</a>
+    <a class="nav-link" href="#Media_Queries">Media Queries</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>CSS stands for Cascading Style Sheets.</p>
+      <p>It is used to style and layout web pages.</p>
+      <code>body { font-family: Arial; }</code>
+      <ul>
+        <li>CSS controls color.</li>
+        <li>CSS controls spacing.</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Selectors">
+      <header>Selectors</header>
+      <p>Selectors choose which HTML elements to style.</p>
+      <p>A class selector targets elements with a specific class.</p>
+      <code>.card { padding: 20px; }</code>
+      <ul>
+        <li>Element selectors</li>
+        <li>Class selectors</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Box_Model">
+      <header>Box Model</header>
+      <p>The box model describes how elements take up space.</p>
+      <p>It includes content, padding, border, and margin.</p>
+      <code>div { margin: 10px; }</code>
+      <ul>
+        <li>Content area</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Flexbox">
+      <header>Flexbox</header>
+      <p>Flexbox helps arrange elements in rows or columns.</p>
+      <p>It is useful for responsive layouts.</p>
+      <code>.container { display: flex; }</code>
+    </section>
+
+    <section class="main-section" id="Media_Queries">
+      <header>Media Queries</header>
+      <p>Media queries apply styles based on screen size.</p>
+      <p>They help websites work on phones, tablets, and desktops.</p>
+      <code>@media (max-width: 600px) { body { font-size: 14px; } }</code>
+    </section>
+  </main>
+
+</body>
+</html>

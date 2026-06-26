@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop Survey</title>
+  </head>
+  <body>
+    <h1 id="title">Workshop Feedback Survey</h1>
+    <p id="description">Please complete this short survey about your experience.</p>
+
+    <form id="survey-form">
+      <label id="name-label" for="name">Name</label>
+      <input
+        id="name"
+        type="text"
+        placeholder="Enter your name"
+        required
+      />
+
+      <label id="email-label" for="email">Email</label>
+      <input
+        id="email"
+        type="email"
+        placeholder="Enter your email"
+        required
+      />
+
+      <label id="number-label" for="number">Age</label>
+      <input
+        id="number"
+        type="number"
+        min="10"
+        max="100"
+        placeholder="Enter your age"
+      />
+
+      <label for="dropdown">Favorite session</label>
+      <select id="dropdown">
+        <option value="html">HTML Basics</option>
+        <option value="css">CSS Styling</option>
+      </select>
+
+      <p>Would you attend again?</p>
+      <label>
+        <input type="radio" name="attend-again" value="yes" />
+        Yes
+      </label>
+      <label>
+        <input type="radio" name="attend-again" value="no" />
+        No
+      </label>
+
+      <p>What did you enjoy?</p>
+      <label>
+        <input type="checkbox" value="lectures" />
+        Lectures
+      </label>
+      <label>
+        <input type="checkbox" value="activities" />
+        Activities
+      </label>
+      <label>
+        <input type="checkbox" value="materials" />
+        Materials
+      </label>
+
+      <label for="comments">Additional comments</label>
+      <textarea id="comments" rows="4" cols="30" placeholder="Share your thoughts"></textarea>
+
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>
